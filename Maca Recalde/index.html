@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Macarena Recalde</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante01.jpg" alt="Macarena Recalde" class="foto-perfil" />
+      <h1>Macarena Recalde</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Hola soy Maca Recalde, tengo 17 años  y naci el 20/02/2009. 
+          Soy un persona tranquila con una familia relativamente grande, dos hermanos y yo en el medio. 
+          Uso lentes desde que tengo dos años pero eso no evita que los siga rayando cada dia de mi vida.
+        </p>
+        <p>
+          Mi comida favorita es la tortilla y en lo dulce el tiramisu. 
+          Amo acaricar gatos por la calle y cada vez que me inviten a un plan random, yo voy a estar ahi.
+          Y como a la mayoria de personas, la música me da paz.
+        
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>California love -2Pac</li>
+        <li>BOOGIE-BROCKHAMPTON </li>
+        <li>Crazy Little Thing Called Love - Queen </li>
+        <li>Chuva de verao- Pedro Mizutani</li>
+        <li>Me Gustas Tu-Manu Chao</li>
+        <li>Am i dreaming-Metro Boomin</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Dark </li>
+        <li>The walking dead </li>
+        <li>Monster </li>
+        <li>Death Note </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+      <!-- Sección Carrusel -->
+        <section class="momentos">
+            <h2>Recorridos:</h2>
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/momentos1.jpg" alt="Momento 1">
+                <div class="caption">
+                    <h3>Parada de casa:</h3>
+                    <p>parada desde casa a centro/escuela</p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos2.jpg" alt="Momento 2">
+                <div class="caption">
+                    <h3>Parada escuela:</h3>
+                    <p>parada donde bajaba para entrar al colegio, a veces con Jade</p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos3.jpg" alt="Momento 3">
+                <div class="caption">
+                    <h3>Otra parada escuela:</h3>
+                    <p>parada donde bajaba para entrar al colegio, a veces con Jade</p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos4.jpg" alt="Momento 4">
+                <div class="caption">
+                    <h3>Parada para casa </h3>
+                    <p>parada para volver a mi barrio, a veces acompañada de Jade</p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/momentos5.jpg" alt="Momento 5">
+                <div class="caption">
+                    <h3>Otra parada para casa:</h3>
+                    <p>parada para volver a mi barrio, a veces acompañada de Bianca</p>
+                  </div>
+              </div>
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+          </section>
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'básico')">Secundaria - Ciclo Básico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'superior')">Secundaria - Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Una vez no deje pasar a una compañerita y me pego una patada en la parte baja</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin01.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Le solia comprar papas fritas en la cantina a mi profesora de plastica</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria01.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Ciclo Básico -->
+  <div id="básico" class="tab-content">
+    <h3>Etapa: Secundaria - Ciclo básico</h3>
+    <p>Una vez se prendio fuego el celular a un compañero en medio de una prueba y tuvimos que terminar la prueba en el pasillo. Aun asi creo que al final se cancelo, no recuerdo</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria01.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+   <!-- Contenido Ciclo Superior -->
+  <div id="superior" class="tab-content">
+    <h3>Etapa: Secundaria - Ciclo Superior</h3>
+    <p>Una amiga jodio tanto a Chat que la mando a dormir, repetidas veces</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria02.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que el trabajo en equipo es todo una mentira y que si se puede</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que disfruten cada momento y que se caguen de risa de lo malo</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Las charlas con mis amigas, las bromas, el ver a mis amigas todos los días.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
